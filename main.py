@@ -7,7 +7,11 @@ last Christmas cookie to entry.txt in the output directory.
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "I didn't eat the last cookie; I heroically removed a crumb hazard before Santa's reindeer slipped on it."
+DENIAL = "I didn't eat the last cookie; "
+HEROIC_CLAIM = "I heroically removed a crumb hazard "
+PUNCHLINE = "before Santa's reindeer slipped on it."
+
+ENTRY_TEXT = DENIAL + HEROIC_CLAIM + PUNCHLINE
 
 
 def main() -> None:
